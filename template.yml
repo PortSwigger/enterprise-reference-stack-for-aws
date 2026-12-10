@@ -60,7 +60,7 @@ Parameters:
   ClusterNodeSize:
     Type: String
     Description: The type of nodes to place in the cluster
-    Default: m6i.xlarge
+    Default: m6i.2xlarge
     AllowedValues:
       - t2.large
       - t2.xlarge
