@@ -104,7 +104,7 @@ is" with the default values or can be customised with the parameters below:
 | NodesSubnetBCidrBlock | The CIDR block to be used by the nodes subnet in availability zone B. | 10.0.12.0/24 |
 | KubernetesVersion | The version of Kubernetes to use in the EKS cluster specified as major.minor e.g. 1.35 | 1.35 |
 | ClusterDiskSize | The disk size for each node in the EKS node group. | 30 |
-| ClusterNodeSize | The type of nodes to place in the cluster. | m6i.xlarge |
+| ClusterNodeSize | The type of nodes to place in the cluster. | m6i.2xlarge |
 | NodeGroupMinSize | The minimum size for the EKS node group. | 2 |
 | NodeGroupMaxSize | The maximum size for the EKS node group. | 10 |
 | NodeGroupDesiredSize | The desired size for the EKS node group. | 2 |
